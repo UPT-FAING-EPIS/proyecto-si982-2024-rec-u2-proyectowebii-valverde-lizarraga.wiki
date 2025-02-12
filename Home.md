@@ -1,4 +1,6 @@
-# Sistema de Gestión de Reservas de Aulas y Laboratorios Universitarios
+# Nombre del Proyecto
+
+Sistema de Gestión de Reservas de Aulas y Laboratorios Universitarios
 
 # Índice
 
